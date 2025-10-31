@@ -1,0 +1,10 @@
+C:\Users\k.krugovyh.9isip221\source\repos\Practic15V1\Practic15V1\bin\Debug\Practic15V1.exe.config
+C:\Users\k.krugovyh.9isip221\source\repos\Practic15V1\Practic15V1\bin\Debug\Practic15V1.exe
+C:\Users\k.krugovyh.9isip221\source\repos\Practic15V1\Practic15V1\bin\Debug\Practic15V1.pdb
+C:\Users\k.krugovyh.9isip221\source\repos\Practic15V1\Practic15V1\obj\Debug\Practic15V1.csprojAssemblyReference.cache
+C:\Users\k.krugovyh.9isip221\source\repos\Practic15V1\Practic15V1\obj\Debug\Practic15V1.Form1.resources
+C:\Users\k.krugovyh.9isip221\source\repos\Practic15V1\Practic15V1\obj\Debug\Practic15V1.Properties.Resources.resources
+C:\Users\k.krugovyh.9isip221\source\repos\Practic15V1\Practic15V1\obj\Debug\Practic15V1.csproj.GenerateResource.cache
+C:\Users\k.krugovyh.9isip221\source\repos\Practic15V1\Practic15V1\obj\Debug\Practic15V1.csproj.CoreCompileInputs.cache
+C:\Users\k.krugovyh.9isip221\source\repos\Practic15V1\Practic15V1\obj\Debug\Practic15V1.exe
+C:\Users\k.krugovyh.9isip221\source\repos\Practic15V1\Practic15V1\obj\Debug\Practic15V1.pdb
