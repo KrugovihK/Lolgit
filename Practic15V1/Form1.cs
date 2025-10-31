@@ -44,7 +44,7 @@ namespace Practic15V1
         {
             DialogResult result = saveFileDialog1.ShowDialog();
             if (result == DialogResult.Cancel) return;
-            string answer = label2.Text + ": " + textBox1.Text + "\n" + label4.Text + ": " + comboBox1.Text + "\n" + label5.Text + "\n" + textBox2.Text + "\n" + label6.Text + "\n" + textBox3.Text + "\n" + label7.Text + "\n" + textBox4.Text;
+            string answer = "Ваши ответы: " + label2.Text + ": " + textBox1.Text + "\n" + label4.Text + ": " + comboBox1.Text + "\n" + label5.Text + "\n" + textBox2.Text + "\n" + label6.Text + "\n" + textBox3.Text + "\n" + label7.Text + "\n" + textBox4.Text;
             string name = "Анкета " + textBox1 + " дата";
             System.IO.File.WriteAllText(name, answer);
         }
